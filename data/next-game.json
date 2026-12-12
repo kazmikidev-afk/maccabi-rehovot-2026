@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-01T09:36:00+02:00",
-  "uid": "ifa-2026-27-round-6",
+  "updatedAt": "2026-12-12T09:35:00+02:00",
+  "uid": "ifa-2026-27-round-7",
   "type": "league",
-  "round": 6,
-  "home": true,
-  "opponent": "ס. נס ציונה",
-  "date": "2026-12-11",
-  "time": "09:30",
-  "venue": "רחובות מכבי רחובות וייסגל סינטטי",
+  "round": 7,
+  "home": false,
+  "opponent": "מכבי אשקלון צפון",
+  "date": "2026-12-19",
+  "time": "",
+  "venue": "",
   "result": null,
-  "roundLabel": "מחזור 6",
+  "roundLabel": "מחזור 7",
   "note": "ליגת ילדים ג׳ מרכז"
 }
